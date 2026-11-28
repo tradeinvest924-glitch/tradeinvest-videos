@@ -35,9 +35,10 @@ svg{display:block;margin:0 auto}
 .cd{position:relative;height:300px;width:100%}
 #photos{position:absolute;inset:0;overflow:hidden}
 .ph{position:absolute;inset:-60px;background-size:cover;background-position:center;opacity:0;will-change:transform,opacity}
-#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,7,.55) 0%,rgba(6,6,7,.22) 35%,rgba(6,6,7,.3) 62%,rgba(6,6,7,.75) 100%)}
+#shade{position:absolute;inset:0;background:radial-gradient(ellipse 75% 32% at 50% 47%,rgba(6,6,7,.62),rgba(6,6,7,0) 100%),linear-gradient(180deg,rgba(6,6,7,.55) 0%,rgba(6,6,7,.22) 35%,rgba(6,6,7,.3) 62%,rgba(6,6,7,.75) 100%)}
 #grid{opacity:.25}
-.scene{text-shadow:0 4px 24px rgba(0,0,0,.85),0 2px 6px rgba(0,0,0,.9)}
+.scene{text-shadow:0 4px 28px rgba(0,0,0,.95),0 2px 8px rgba(0,0,0,1)}
+.scene .xs{font-size:30px!important;color:rgba(244,241,234,.9)!important;opacity:1}
 .pill,.tag{background:rgba(6,6,7,.55)!important}
 </style></head><body>
 <div id="bg"></div><div id="photos"></div><div id="shade"></div><div id="grid"></div>
