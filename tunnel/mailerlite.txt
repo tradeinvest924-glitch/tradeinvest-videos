@@ -1,0 +1,5 @@
+MailerLite (compte tradeinvest924@gmail.com, id 2835977)
+- Groupe « E-book Trade Invest » : 205587713127089431
+- Formulaire « Inscription E-book gratuit » (embedded) : 205587772852930019 (contenu à designer dans le tableau de bord)
+  Page publique du formulaire : https://preview.mailerlite.io/forms/2835977/205587772852930019/share
+- Automation « Bienvenue E-book → Trade Invest Academy » : 205587747213149751 (5 emails J0/J1/J3/J5/J7, FR, désactivée : compte pas encore autorisé à envoyer)
