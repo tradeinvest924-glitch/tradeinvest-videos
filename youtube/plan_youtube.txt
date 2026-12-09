@@ -1,0 +1,11 @@
+PLAN YOUTUBE TRADE INVEST (décidé le 09/12/2026, voir le doc « Plan YouTube Trade Invest »)
+Rythme : 1 vidéo longue 16:9 (8-12 min) le dimanche 18h + 3 Shorts (lun/mer/ven 18h).
+Shorts de départ (reels evergreen à re-sonoriser avec une fin YouTube) :
+ 1. 3 habitudes (v07_habitudes)        2. Règle 50/30/20 (v14_503020)
+ 3. 100 €/mois 20 ans (v13_interets)   4. 3 erreurs (t01_erreurs)
+ 5. 3 choses avant le 31/12 (v11_avant31, à publier avant le 31/12)
+ 6. 1er janvier : 3 changements (v12_janvier, avant le 01/01)
+Fin parlée YouTube (une seule prise, jamais montée) : « Le lien vers mon guide gratuit est dans la description. Abonne-toi pour la suite. »
+Vidéos longues prévues : 1) Combien épargner avec 1 800 € par mois ? 2) 100 €/mois pendant 20 ans : le calcul 3) Livret A ou PEA en 2027 4) 5 erreurs qui te coûtent de l'argent chaque mois.
+Description type : résumé 2 lignes, chapitres, « 📘 Guide gratuit : https://ebook-tradeinvest.netlify.app », « 🎓 Formation : https://formation-tradeinvest.netlify.app », « Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital. », #hashtags.
+Metricool youtubeData : type "short" ou "video", privacy "public", madeForKids false, isAiGeneratedContent true, category EDUCATION.
