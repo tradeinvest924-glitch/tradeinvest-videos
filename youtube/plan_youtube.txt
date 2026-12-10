@@ -11,4 +11,4 @@ Description type : résumé 2 lignes, chapitres, « 📘 Guide gratuit : https:/
 Metricool youtubeData : type "short" ou "video", privacy "public", madeForKids false, isAiGeneratedContent true, category EDUCATION.
 
 
-PRONONCIATION (validée par Axel le 10/12) : dans les textes voix, écrire « Treyd Invest » (jamais « Trade Invest ») pour que la voix dise le nom à l anglaise. À l écran et dans les descriptions, garder « Trade Invest ».
+PRONONCIATION (validée par Axel le 10/12) : dans les textes voix, écrire « Treyd Ine-veste » (jamais « Trade Invest ») pour que la voix dise le nom à l anglaise. À l écran et dans les descriptions, garder « Trade Invest ».
