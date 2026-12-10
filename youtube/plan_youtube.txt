@@ -9,3 +9,6 @@ Fin parlée YouTube (une seule prise, jamais montée) : « Le lien vers mon guid
 Vidéos longues prévues : 1) Combien épargner avec 1 800 € par mois ? 2) 100 €/mois pendant 20 ans : le calcul 3) Livret A ou PEA en 2027 4) 5 erreurs qui te coûtent de l'argent chaque mois.
 Description type : résumé 2 lignes, chapitres, « 📘 Guide gratuit : https://ebook-tradeinvest.netlify.app », « 🎓 Formation : https://formation-tradeinvest.netlify.app », « Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital. », #hashtags.
 Metricool youtubeData : type "short" ou "video", privacy "public", madeForKids false, isAiGeneratedContent true, category EDUCATION.
+
+
+PRONONCIATION (validée par Axel le 10/12) : dans les textes voix, écrire « Treyd Invest » (jamais « Trade Invest ») pour que la voix dise le nom à l anglaise. À l écran et dans les descriptions, garder « Trade Invest ».
