@@ -49,3 +49,51 @@ Exemple chiffré hypothétique (5 %/an), rendement non garanti.
 Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital.
 #epargne #budget #investir #financespersonnelles
 Tags : épargne, budget 1800 euros, règle 50 30 20, épargne de précaution, livret A, PEA, ETF, intérêts composés
+
+=== SEMAINE 2 (à valider par Axel avant programmation) ===
+
+[L02] long/l02_100_par_mois_20_ans.mp4 (16:9, ~2 min 30) — dim 20/12 18h
+Miniature : long/miniature_l02_B.png (bleu nuit) / A en secours
+Titre : 100 € par mois pendant 20 ans : combien tu as à la fin ?
+Description :
+100 € par mois pendant 20 ans, c'est 24 000 € versés. Mais combien à la fin ? Calcul simple, 3 hypothèses, et l'erreur qui coûte le plus cher.
+
+00:00 100 € par mois
+00:15 Le calcul de base
+00:26 L'argent qui dort et l'inflation
+00:38 Sans risque : combien ?
+00:48 Les intérêts composés
+00:58 3 hypothèses : 3 %, 5 %, 7 %
+01:15 L'erreur qui coûte le plus cher : attendre
+01:34 Concrètement : 3 étapes
+02:00 Attention au risque
+02:10 Récap
+
+📘 Guide gratuit : https://ebook-tradeinvest.netlify.app
+🎓 Formation Trade Invest Academy : https://formation-tradeinvest.netlify.app
+
+Exemples chiffrés hypothétiques (versements mensuels, intérêts composés mensuels), rendements non garantis.
+Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital.
+#epargne #interetscomposes #investir #financespersonnelles
+Tags : 100 euros par mois, intérêts composés, épargne, investir, PEA, ETF, combien épargner
+
+[S4] shorts/yt_s4_erreurs.mp4 — lun 21/12 18h
+Titre : 3 erreurs qui te coûtent de l'argent chaque mois #Shorts
+Description : Abonnements oubliés, frais bancaires, épargne qui dort : 3 fuites d'argent faciles à corriger.
+Guide gratuit : https://ebook-tradeinvest.netlify.app — Formation : https://formation-tradeinvest.netlify.app
+Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital.
+#argent #budget #epargne #Shorts
+
+[S5] shorts/yt_s5_3mois.mp4 — mer 23/12 18h
+Titre : 3 mois de dépenses : ton matelas de sécurité #Shorts
+Description : Combien garder de côté en cas de coup dur ? La règle simple des 3 mois, et où placer cet argent.
+Guide gratuit : https://ebook-tradeinvest.netlify.app — Formation : https://formation-tradeinvest.netlify.app
+Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital.
+#epargne #budget #epargnedeprecaution #Shorts
+
+[S6] shorts/yt_s6_payer.mp4 — ven 25/12 18h
+Titre : 50 €/mois = 600 € par an sans y penser #Shorts
+Description : Le secret des gens qui épargnent vraiment : se payer en premier avec un virement automatique.
+Guide gratuit : https://ebook-tradeinvest.netlify.app — Formation : https://formation-tradeinvest.netlify.app
+Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital.
+#epargne #argent #astuce #Shorts
