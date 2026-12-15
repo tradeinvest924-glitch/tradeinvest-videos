@@ -213,3 +213,28 @@ Calculs : versements mensuels, rendements moyens hypothétiques, hors frais et f
 Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital.
 #epargne #investir #interetscomposes #argent
 Tags : 100 euros par mois, épargner 100 euros par mois, intérêts composés, investir, livret A, PEA, ETF, épargne, finances personnelles
+
+==================== L03 v2 (10 min 31, style « moins IA ») — en attente de validation, remplacera l03 du dim 27/12 ====================
+Fichier : long/l03v2_livret_a_ou_pea_2027.mp4 — miniature : long/miniature_l03_B.png (inchangée)
+Titre : Livret A ou PEA en 2027 ? (le bon ordre pour ton argent)
+Description :
+Livret A ou PEA ? La vraie réponse, c'est l'ordre. Je compare les deux avec les chiffres d'aujourd'hui (taux, plafonds, règle des 5 ans), deux exemples concrets, une simulation sur 15 ans, et l'ordre exact que je suivrais en 2027. Avec le petit détail de date sur le PEA que presque personne ne connaît.
+
+00:00 Livret A ou PEA ?
+00:46 Le Livret A, LDDS et LEP : taux et plafonds
+01:54 La limite du Livret A
+03:02 Le PEA : une enveloppe, pas un placement
+04:05 La règle des 5 ans (et « prendre date »)
+05:05 Le risque : la Bourse monte… et descend
+06:12 Deux exemples concrets + simulation
+07:38 L'ordre à suivre en 2027
+08:40 Questions fréquentes
+09:45 Récap
+
+📘 Guide gratuit : https://ebook-tradeinvest.netlify.app
+🎓 Formation Trade Invest Academy : https://formation-tradeinvest.netlify.app
+
+Informations à jour en décembre 2026 : Livret A 1,7 % (révision prévue au 1er février 2027), LEP 2,5 %, plafonds en vigueur. Simulations : versements mensuels, hypothèses de rendement non garanties, avant frais et prélèvements sociaux.
+Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital.
+#livretA #PEA #epargne #investir
+Tags : livret A ou PEA, livret A 2027, PEA, épargne, investir, LEP, LDDS, règle des 5 ans PEA, finances personnelles
