@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:P;src:url(file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#0F1C3F;font-family:P,sans-serif}
+#cam{position:absolute;inset:0;transform-origin:540px 900px}
+#bg{position:absolute;inset:-40px;background:url(bg.jpg) center/cover}
+#tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,28,63,.55),rgba(15,28,63,.25) 45%,rgba(15,28,63,.6))}
+#axel{position:absolute;width:940px;height:2872px;left:70px;top:560px;background:url(axel.png) center top/contain no-repeat;transform-origin:470px 700px;filter:drop-shadow(0 30px 50px rgba(0,0,0,.5))}
+#table{position:absolute;left:-40px;right:-40px;top:1480px;height:520px;background:linear-gradient(180deg,#22345f,#16264d 30%,#0F1C3F);border-top:6px solid #8EC5FF33;box-shadow:0 -20px 60px rgba(0,0,0,.45)}
+.obj{position:absolute;opacity:0;filter:drop-shadow(0 26px 22px rgba(0,0,0,.55))}
+#cap{position:absolute;left:50px;right:50px;top:150px;text-align:center}
+#cap .l{display:block;color:#F6F4EF;font-size:74px;line-height:1.12;text-shadow:0 6px 24px rgba(0,0,0,.65)}
+#cap .k{color:#FF6B4A}
+#cta{position:absolute;left:0;right:0;top:1520px;text-align:center;opacity:0}
+#cta .s{display:block;color:#F6F4EF;font-size:60px;margin-bottom:10px;text-shadow:0 4px 18px rgba(0,0,0,.7)}
+#cta .k{display:inline-block;color:#FF6B4A;font-size:170px;line-height:1;letter-spacing:4px;text-shadow:0 2px 0 #c94a2d,0 4px 0 #b8432a,0 6px 0 #a63b25,0 8px 0 #943420,0 10px 0 #822d1b,0 22px 30px rgba(0,0,0,.55)}
+#disc{position:absolute;left:0;right:0;bottom:46px;text-align:center;color:#F6F4EFcc;font-size:28px;opacity:0}
+#brand{position:absolute;left:0;right:0;top:70px;text-align:center;color:#8EC5FF;font-size:26px;letter-spacing:8px}
+</style></head><body>
+<div id="cam"><div id="bg"></div><div id="tint"></div><div id="axel"></div><div id="table"></div><div id="objs"></div></div>
+<div id="brand">TRADE INVEST</div>
+<div id="cap"></div>
+<div id="cta"><span class="s">Commente</span><span class="k">E-BOOK</span></div>
+<div id="disc">Ceci n’est pas un conseil financier. Investir comporte un risque de perte en capital.</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const N='#0F1C3F',W='#F6F4EF',C='#FF6B4A',B='#8EC5FF';
+// ---- objets SVG (x,y = position sur la table, t0 apparition, t1 disparition) ----
+function card(w,h,inner,bg=W){return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect x="4" y="4" width="${w-8}" height="${h-8}" rx="22" fill="${bg}"/>${inner}</svg>`}
+const T=(x,y,s,txt,col=N,anchor='middle')=>`<text x="${x}" y="${y}" font-family="P" font-size="${s}" fill="${col}" text-anchor="${anchor}">${txt}</text>`;
+const O=[];
+function add(id,x,y,t0,t1,svg,kind='pop'){const d=document.createElement('div');d.className='obj';d.id=id;d.style.left=x+'px';d.style.top=y+'px';d.innerHTML=svg;$('objs').appendChild(d);O.push({d,t0,t1,kind});}
+// 1. salaire net + charges qui s'envolent
+add('pay',330,1500,0.3,7.7,card(420,300,`<rect x="4" y="4" width="412" height="70" rx="22" fill="${B}"/>${T(210,54,40,'FICHE DE PAIE')}${T(210,150,34,'salaire net','#4a5878')}${T(210,235,78,'1 800 €',C)}`));
+[['Loyer',90,1530,1.5],['Abonnements',700,1520,3.7],['Assurances',120,1700,4.4]].forEach(([n,x,y,t],i)=>add('ch'+i,x,y,t,5.3+i*0.15,card(300,120,T(150,78,40,n,N),'#FFE08A'),'fly'));
+add('dep',250,1760,5.3,7.7,card(580,110,T(290,72,46,'= ton point de départ',W),N));
+// 2. dépenses x3 -> épargne de sécurité
+[0,1,2].forEach(i=>add('m'+i,140+i*290,1520,8.8+i*0.35,13.2,card(250,170,`${T(125,62,30,'dépenses','#4a5878')}${T(125,122,48,'1 mois',N)}`)));
+add('x3',800,1440,10.6,13.2,card(200,120,T(100,88,80,'×3',W),C));
+add('vault',290,1520,11.6,15.9,`<svg width="500" height="380" viewBox="0 0 500 380"><rect x="20" y="20" width="460" height="340" rx="30" fill="#2b3f70" stroke="${B}" stroke-width="8"/><circle cx="250" cy="170" r="90" fill="${N}" stroke="${B}" stroke-width="10"/><g stroke="${W}" stroke-width="10"><line x1="250" y1="95" x2="250" y2="245"/><line x1="175" y1="170" x2="325" y2="170"/></g><rect x="70" y="290" width="360" height="50" rx="14" fill="${W}"/>${T(250,328,32,'ÉPARGNE DE SÉCURITÉ')}</svg>`);
+add('no',650,1450,13.4,15.9,card(330,120,T(165,80,44,'0 € investi',W),C));
+// 3. carte bleue à crédit
+add('cb',290,1530,16.6,20.8,`<svg width="500" height="320" viewBox="0 0 500 320"><rect x="10" y="10" width="480" height="300" rx="30" fill="#3b6fd8"/><rect x="50" y="90" width="80" height="60" rx="10" fill="#FFE08A"/><rect x="50" y="220" width="300" height="24" rx="12" fill="#ffffff66"/>${T(440,70,36,'CARTE','#ffffffcc','end')}</svg>`);
+add('cred',560,1470,19.5,20.8,card(360,130,T(180,90,64,'À CRÉDIT',W),C),'stamp');
+// 4. paie automatique
+add('cal',150,1510,21.3,27.4,`<svg width="360" height="360" viewBox="0 0 360 360"><rect x="10" y="40" width="340" height="310" rx="26" fill="${W}"/><rect x="10" y="40" width="340" height="90" rx="26" fill="${C}"/><rect x="10" y="100" width="340" height="30" fill="${C}"/>${T(180,105,40,'JOUR DE PAIE',W)}${T(180,270,130,'28',N)}</svg>`);
+add('coin',600,1520,24.3,27.4,`<svg width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="130" fill="${B}" stroke="${W}" stroke-width="12"/>${T(150,180,86,'20 €',N)}</svg>`,'drop');
+add('auto',560,1800,22.4,27.4,card(380,100,T(190,68,40,'⟳ automatique',W),N));
+// 5. frais vs promesses
+add('prom',140,1500,30.7,32.2,card(400,190,`${T(200,80,34,'promesse','#4a5878')}${T(200,155,76,'+30 %/an',N)}<line x1="40" y1="160" x2="360" y2="60" stroke="${C}" stroke-width="14" stroke-linecap="round"/>`),'pop');
+add('frais',570,1520,29.3,32.2,card(380,190,`${T(190,80,34,'frais en euros','#4a5878')}${T(190,155,64,'lis-les',C)}`));
+add('loupe',470,1640,29.6,32.2,`<svg width="260" height="260" viewBox="0 0 260 260"><circle cx="110" cy="110" r="80" fill="#8EC5FF33" stroke="${W}" stroke-width="16"/><line x1="170" y1="170" x2="240" y2="240" stroke="${W}" stroke-width="24" stroke-linecap="round"/></svg>`);
+// 6. baisse de 30 %
+add('chart',180,1490,33.8,38.5,`<svg width="720" height="360" viewBox="0 0 720 360"><rect x="0" y="0" width="720" height="360" rx="30" fill="${W}"/><polyline points="40,120 160,90 260,140 360,100 450,250 560,280 680,240" fill="none" stroke="${C}" stroke-width="14" stroke-linejoin="round"/>${T(560,110,80,'−30 %',C)}</svg>`,'draw');
+add('regle',300,1650,36.4,38.5,card(480,170,`${T(240,70,34,'ma règle, à froid','#4a5878')}${T(240,135,46,'je garde le cap',N)}`,'#FFE08A'));
+// 7. liberté en € / mois
+add('lib',190,1520,39.6,43.4,card(700,260,`${T(350,90,42,'ma liberté','#4a5878')}${T(350,200,96,'… € / mois',C)}`));
+add('calc',760,1440,41.6,43.4,card(240,120,T(120,82,44,'= calcul',W),N));
+// 8. e-book 7 étapes
+add('book',300,1390,43.6,46.6,`<svg width="480" height="430" viewBox="0 0 480 430"><polygon points="60,60 380,30 420,60 420,400 100,420 60,390" fill="#0b1630"/><rect x="60" y="60" width="340" height="340" rx="16" fill="${N}" stroke="${B}" stroke-width="6"/><rect x="60" y="60" width="26" height="340" fill="${C}"/>${T(240,170,64,'E-BOOK',W)}${T(240,240,34,'gratuit',B)}${T(240,330,40,'7 étapes',C)}</svg>`);
+// ---- sous-titres ----
+const CAP=[[0.1,1.4,'Prends ton <span class=k>salaire net</span>'],[1.5,5.2,'retire tes <span class=k>charges fixes</span>'],[5.3,7.8,'ce qui reste, c’est ton <span class=k>point de départ</span>'],
+[8.0,11.1,'prends tes dépenses du mois<br><span class=k>× 3</span>'],[11.2,13.2,'c’est ton <span class=k>épargne de sécurité</span>'],[13.3,16.2,'avant ça, tu n’investis<br><span class=k>pas un euro</span>'],
+[16.4,20.8,'sinon le premier imprévu,<br>c’est ta CB qui le paie… <span class=k>à crédit</span>'],[21.0,23.0,'choisis un montant <span class=k>automatique</span>'],[23.1,25.2,'le jour de ta paie,<br>même <span class=k>20 €</span>'],[25.3,27.5,'la régularité bat<br>le <span class=k>moment parfait</span>'],
+[27.7,30.7,'avant d’acheter,<br>regarde les <span class=k>frais</span> en euros'],[30.8,32.2,'pas les <span class=k>promesses</span> en gros'],[32.3,33.7,'décide <span class=k>à froid</span>'],[33.8,36.4,'si ça baisse de <span class=k>30 %</span>,<br>tu fais quoi ?'],[36.5,38.6,'écris <span class=k>ta règle</span> maintenant'],
+[38.7,41.5,'dernière étape : ta <span class=k>liberté</span><br>en euros par mois'],[41.6,43.4,'un calcul,<br><span class=k>pas un miracle</span>'],[43.5,46.7,'les <span class=k>7 étapes</span><br>de mon e-book gratuit'],[46.8,50.5,'commente <span class=k>E-BOOK</span><br>et je te l’envoie']];
+const SEG=[0,8.0,16.4,21.0,27.7,32.3,38.7,43.5,46.8];
+let lastCap='';
+function render(t){
+ // caméra : punch-in à chaque segment
+ let si=0;SEG.forEach((s,i)=>{if(t>=s)si=i});const u=t-SEG[si];
+ const z=1+0.045*(1-ease(u/0.35))*(si>0?1:0)+0.015*Math.sin(t*0.4);
+ $('cam').style.transform=`scale(${(1.04+ (si%2?0.025:0))*z})`;
+ // Axel : respiration, léger balancement, hochement en parlant
+ const talk=0.5+0.5*Math.sin(t*9.3)*Math.sin(t*2.1);
+ const ax=$('axel');ax.style.transform=`translate(${Math.sin(t*0.7)*10}px,${(1-ease(t/0.6))*300 + Math.sin(t*1.6)*5 - talk*4}px) rotate(${Math.sin(t*0.9)*1.1}deg) scale(${1+0.006*Math.sin(t*1.6)})`;
+ // objets
+ O.forEach(o=>{const a=(t-o.t0)/0.45,b=(o.t1-t)/0.3;let op=cl(a*3)*cl(b),tr='';
+  if(o.kind=='fly'){const f=cl((t-(o.t1-0.6))/0.6);op=cl(a*3)*(1-f);tr=`translate(${(o.d.offsetLeft<500?-1:1)*f*600}px,${-f*500}px) rotate(${f*40}deg) scale(${back(a)})`;}
+  else if(o.kind=='drop'){tr=`translateY(${(1-ease(a))*-900}px) rotate(${(1-ease(a))*-90}deg)`;}
+  else if(o.kind=='stamp'){tr=`scale(${2.2-1.2*ease(a*1.6)}) rotate(-8deg)`;}
+  else if(o.kind=='draw'){tr=`scaleX(${ease(a)})`;o.d.style.transformOrigin='left center';}
+  else {tr=`translateY(${(1-back(a))*140}px) scale(${0.5+0.5*back(a)}) rotate(${Math.sin(t*1.3+o.t0)*1.2}deg)`;}
+  if(t<o.t0||t>o.t1)op=0;o.d.style.opacity=op;o.d.style.transform=tr;});
+ // sous-titres
+ const c=CAP.find(([a,b])=>t>=a&&t<b);const html=c?c[2].split('<br>').map(l=>`<span class=l>${l}</span>`).join(''):'';
+ if(html!==lastCap){$('cap').innerHTML=html;lastCap=html;}
+ const ca=c?cl((t-c[0])/0.15):0;$('cap').style.opacity=ca;$('cap').style.transform=`translateY(${(1-ease((c?t-c[0]:0)/0.25))*30}px)`;
+ // CTA final
+ const k=(t-46.8)/0.5;$('cta').style.opacity=cl(k*2);$('cta').style.transform=`scale(${0.4+0.6*back(k)}) translateY(${Math.sin(t*3)*6}px)`;
+ $('disc').style.opacity=cl((t-46.8)/0.5);
+}
+window.render=render;window.DUR=50.6;render(0);
+</script></body></html>
