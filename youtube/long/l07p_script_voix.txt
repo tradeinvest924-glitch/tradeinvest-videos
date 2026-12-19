@@ -1,0 +1,125 @@
+VIDÉO LONGUE 7 (peps, 10 min +) — « Les ETF expliqués simplement » — dim 24/01 18h30
+Chiffres vérifiés le 19/12/2026 (sources pour Axel uniquement) : PEA plafond 150 000 €, retrait avant 5 ans = clôture (sauf exceptions), après 5 ans gains exonérés d'impôt sur le revenu, prélèvements sociaux dus (service-public.gouv.fr F2385, vérifié 22/05/2026) ; prélèvements sociaux PEA 18,6 % depuis le 01/01/2026 (Meilleurtaux, 09/02/2026) ; PFU 31,4 % en 2026 (12,8 % + 18,6 %) (Meilleurtaux avril 2026, service-public entreprendre A18796).
+Exemple Karim (50 €/mois, 20 ans, simulations 0 %, 3 %, 6 %/an) = illustration hypothétique, rendements non garantis.
+
+=== C1 ===
+[enthusiastic] Et si je te disais qu'avec un seul achat, et seulement quelques dizaines d'euros, tu peux devenir un tout petit actionnaire de plus de mille entreprises dans le monde ? Pas besoin d'être expert. Pas besoin de passer tes journées devant des graphiques. Et pourtant, beaucoup de gens n'osent pas. Ils pensent que la bourse, c'est un casino, ou un truc réservé aux banquiers. Aujourd'hui, on remet les choses à plat.
+
+Ça s'appelle un E. T. F. Et c'est devenu l'un des moyens les plus populaires pour commencer à investir en bourse.
+
+Moi c'est Axel, de Treyd Ine-veste. Mon truc, c'est d'expliquer l'argent simplement, avec des vrais chiffres, et sans te vendre du rêve.
+
+Au programme : ce qu'est vraiment un E. T. F., pourquoi ça plaît autant, les risques dont on parle trop peu, où en acheter, un exemple chiffré, et les erreurs à éviter. Et reste bien jusqu'au bout : je te donne les cinq règles à retenir avant ton premier achat. Allez, c'est parti !
+
+=== C2 ===
+[enthusiastic] Alors, un E. T. F., c'est quoi ? Imagine un panier. Dans ce panier, il n'y a pas une seule entreprise, il y en a des dizaines, des centaines, parfois plus de mille.
+
+Un exemple simple : si dans le panier il y a une entreprise de téléphones, une banque, un fabricant de médicaments et une chaîne de supermarchés, tu possèdes un tout petit bout de chacune. Quand l'une va mal, les autres peuvent compenser.
+
+Le panier suit un indice. Un indice, c'est une liste d'entreprises choisies selon des règles. Par exemple, le CAC quarante, ce sont quarante grandes entreprises françaises. D'autres indices regroupent les grandes entreprises du monde entier, dans des dizaines de pays.
+
+Quand tu achètes une part d'E. T. F., tu achètes un petit morceau de tout le panier d'un coup. Si l'ensemble des entreprises progresse, ton E. T. F. progresse. Si elles baissent, il baisse aussi.
+
+Et le mot E. T. F. veut simplement dire « fonds coté en bourse ». On l'appelle aussi un tracker, parce qu'il traque, il suit, son indice. Il n'y a pas de gérant qui essaie de deviner quelles actions vont monter. Le fonds copie l'indice, tout simplement.
+
+Retiens bien cette idée : avec un E. T. F., tu ne paries pas sur une entreprise. Tu achètes un morceau de toute une économie.
+
+=== C3 ===
+[enthusiastic] Pourquoi les E. T. F. ont autant de succès ? Il y a trois grandes raisons.
+
+Première raison : la diversification. Si une entreprise du panier fait faillite, c'est une ligne parmi des centaines. Ton argent ne repose pas sur une seule boîte. C'est l'inverse de tout miser sur une action à la mode.
+
+Deuxième raison : les frais. Comme il n'y a pas de gérant qui choisit les actions, les frais sont souvent très bas. Pour beaucoup d'E. T. F. sur les grands indices, on parle de zéro virgule un à zéro virgule cinq pour cent par an. Certains fonds gérés de façon classique prennent plutôt un virgule cinq à deux pour cent par an. Et sur vingt ans, tu as vu dans la vidéo sur l'assurance vie à quel point les frais comptent.
+
+Troisième raison : la simplicité. Un seul produit, compréhensible, que tu peux acheter un peu chaque mois. Pas besoin de lire les résultats de cinquante entreprises. Et en plus, la plupart des E. T. F. sont transparents : tu peux voir à tout moment ce qu'il y a dans le panier.
+
+Et c'est pour ça que beaucoup de débutants commencent par là : c'est simple, peu coûteux, et très diversifié.
+
+=== C4 ===
+[enthusiastic] Mais attention. Diversifié, ça ne veut pas dire sans risque. Et ça, on n'en parle pas assez.
+
+Un E. T. F. qui suit la bourse monte et descend avec la bourse. Dans l'histoire récente, il y a déjà eu des baisses de trente, quarante pour cent, et parfois plus. Ça peut durer des mois, et même des années avant de revenir au niveau d'avant. Rien n'est garanti : tu peux perdre une partie de ton argent.
+
+La vraie question, c'est donc : est-ce que tu pourrais regarder ton investissement baisser d'un tiers, sans paniquer et sans vendre ? Si la réponse est non, ce n'est pas grave. Ça veut juste dire que la part en bourse doit être plus petite, ou que ce n'est pas encore le moment.
+
+C'est pour ça que l'horizon est essentiel. Les E. T. F. actions, c'est pour de l'argent dont tu n'auras pas besoin avant longtemps : on parle souvent d'au moins cinq à huit ans, et idéalement plus. L'argent pour un projet dans deux ans, lui, n'a rien à faire en bourse.
+
+Et un dernier point : il existe des E. T. F. un peu spéciaux, avec un effet de levier, qui amplifient les hausses mais aussi les baisses. Ceux-là, pour débuter, on les évite complètement.
+
+=== C5 ===
+[enthusiastic] Concrètement, où est-ce qu'on achète des E. T. F. ? Il y a trois grandes portes d'entrée en France.
+
+La première, c'est le P. E. A., le plan d'épargne en actions. Tu peux y verser jusqu'à cent cinquante mille euros. Et il accepte beaucoup d'E. T. F., y compris certains qui suivent des indices mondiaux. Mais attention : tous les E. T. F. ne sont pas éligibles au P. E. A. Vérifie toujours avant d'acheter. Son gros avantage, c'est la fiscalité.
+
+Avant cinq ans, si tu retires de l'argent, en général ton P. E. A. est clôturé, et les gains sont taxés à trente et un virgule quatre pour cent. Après cinq ans, c'est beaucoup plus doux : pas d'impôt sur le revenu sur les gains, seulement les prélèvements sociaux, qui sont passés à dix-huit virgule six pour cent en deux mille vingt-six. Et tu peux faire des retraits partiels sans fermer ton plan.
+
+Comme pour l'assurance vie, l'astuce, c'est d'ouvrir ton P. E. A. tôt, même avec un petit montant, pour lancer le compteur des cinq ans.
+
+La deuxième porte, c'est le compte-titres. Aucun plafond, tous les E. T. F. du monde, mais pas d'avantage fiscal : les gains sont taxés à trente et un virgule quatre pour cent.
+
+Et la troisième, c'est l'assurance vie, avec des E. T. F. en unités de compte, si ton contrat en propose.
+
+=== C6 ===
+[enthusiastic] Passons aux chiffres. Prenons Karim. Il a vingt-cinq ans, son épargne de précaution est en place, et il décide d'investir cinquante euros par mois dans un E. T. F. monde, pendant vingt ans.
+
+Au total, il aura versé douze mille euros. Maintenant, regardons trois hypothèses. Je le répète : ce sont des hypothèses, pas des promesses.
+
+Si le marché ne rapporte rien en moyenne sur vingt ans, Karim a ses douze mille euros. Avec trois pour cent par an en moyenne, il aurait environ seize mille quatre cents euros. Et avec six pour cent par an, environ vingt-trois mille cent euros.
+
+Tu vois l'écart ? Pour le même effort, cinquante euros par mois, le résultat peut presque doubler… ou rester plat. Et il peut aussi, sur certaines périodes, être en perte. Personne ne connaît le chiffre à l'avance. Et note bien : ces calculs ne tiennent pas compte des frais ni des impôts. Dans la vraie vie, il faut les retirer.
+
+Mais il y a une chose que Karim contrôle à cent pour cent : sa régularité. En investissant chaque mois, il achète parfois cher, parfois moins cher, et il lisse ses prix d'achat. Il n'a pas besoin de deviner le bon moment. Et c'est souvent ce qui fait la différence entre ceux qui restent investis, et ceux qui abandonnent au premier coup dur.
+
+=== C7 ===
+[enthusiastic] Alors, comment te lancer, concrètement ? Voici la méthode en quatre étapes.
+
+Étape un : la sécurité d'abord. Trois à six mois de dépenses sur un livret, disponibles tout de suite. Tant que ce matelas n'existe pas, tu n'investis pas un euro en bourse. Sinon, au premier imprévu, tu risques de vendre au pire moment.
+
+Étape deux : ouvre ton enveloppe. Pour beaucoup de gens, c'est le P. E. A. Compare les frais de courtage, c'est-à-dire ce que tu paies à chaque achat, et les frais de tenue de compte. Écrits noir sur blanc, en euros.
+
+Étape trois : choisis un E. T. F. simple et large. Plutôt un indice très diversifié, avec des frais bas, et un encours important. Pas besoin d'en collectionner dix. Un ou deux bien choisis suffisent souvent pour commencer.
+
+Étape quatre : programme un achat automatique, le jour de ta paie. Même cinquante euros. Et ensuite… tu laisses faire le temps. Tu ne regardes pas tous les jours. Une fois par mois, ou même une fois par trimestre, c'est largement assez. Et si un mois tu ne peux pas, ce n'est pas grave. Tu baisses le montant, mais tu ne coupes pas l'habitude.
+
+=== C8 ===
+[enthusiastic] Maintenant, les erreurs que je vois le plus souvent. Et elles coûtent cher.
+
+Erreur numéro un : vendre en panique. Le marché baisse de vingt pour cent, les informations sont alarmantes, et on vend tout. Et là, on transforme une baisse temporaire en perte bien réelle. Décide ta règle à froid, par écrit, avant que le marché bouge.
+
+Erreur numéro deux : acheter ce qui a le plus monté. Un E. T. F. a pris quarante pour cent l'an dernier sur un secteur à la mode ? Ça ne dit rien de l'année prochaine. Les performances passées ne préjugent pas des performances futures.
+
+Erreur numéro trois : acheter dix E. T. F. qui contiennent les mêmes entreprises. Tu crois être diversifié, mais en réalité tu as cinq fois les mêmes géants. Ça complique tout pour rien.
+
+Erreur numéro quatre : les produits à effet de levier, ou les E. T. F. très spécialisés, sans comprendre comment ils fonctionnent. Si tu ne peux pas expliquer ce que tu achètes en une phrase, tu ne l'achètes pas.
+
+Et erreur numéro cinq : attendre le moment parfait pour commencer. Il n'arrive jamais. La régularité bat l'attente du moment parfait.
+
+=== C9 ===
+[enthusiastic] Avant de conclure, quelques questions qu'on me pose souvent.
+
+Première question : « Capitalisant ou distribuant, c'est quoi ? » Un E. T. F. distribuant te verse les dividendes des entreprises. Un capitalisant les réinvestit automatiquement dans le fonds. Pour faire grandir ton capital sur le long terme, beaucoup préfèrent le capitalisant : c'est plus simple, et dans un P. E. A., ça ne change rien à tes impôts tant que tu ne retires pas.
+
+Deuxième question : « Je peux commencer avec combien ? » Le prix d'une part peut aller de quelques euros à quelques centaines d'euros, selon l'E. T. F. Et certains courtiers permettent d'investir des montants fixes. Donc oui, tu peux commencer petit. Fais juste attention que les frais de courtage ne mangent pas tout sur des petits achats.
+
+Troisième question : « Et si la bourse s'effondre juste après mon premier achat ? » C'est possible. C'est justement pour ça qu'on investit régulièrement, sur une longue durée, et avec de l'argent dont on n'a pas besoin. Une baisse au début, quand tu continues à acheter chaque mois, te permet d'acheter moins cher.
+
+Et une dernière : « E. T. F. ou actions individuelles ? » Pour débuter, l'E. T. F. est souvent plus simple et plus diversifié. Les actions en direct demandent plus de temps, plus d'analyse, et elles sont plus risquées si tu en as peu.
+
+=== C10 ===
+[excited] Allez, les règles à retenir.
+
+Première règle : un E. T. F., c'est un panier. Tu achètes un morceau de toute une économie, pas une seule entreprise.
+
+Deuxième règle : diversifié ne veut pas dire sans risque. Des baisses de trente pour cent ou plus peuvent arriver.
+
+Troisième règle : la sécurité d'abord. Ton épargne de précaution sur un livret, avant le premier euro en bourse.
+
+Quatrième règle : simple et pas cher. Un ou deux E. T. F. larges, avec des frais bas, dans la bonne enveloppe.
+
+Cinquième règle : la régularité bat le moment parfait. Un achat automatique chaque mois, et la patience.
+
+[enthusiastic] Et surtout, retiens ça : en bourse, le plus important, ce n'est pas d'être malin. C'est d'être régulier, et de rester calme.
+
+Et toi, dis-moi en commentaire : tu as déjà acheté ton premier E. T. F., ou pas encore ? Mets un like, abonne-toi, et partage cette vidéo à quelqu'un qui pense que la bourse, c'est réservé aux experts. Mon guide gratuit est dans la description.
+
+Ceci n'est pas un conseil financier. Investir comporte un risque de perte en capital. À dimanche prochain !
