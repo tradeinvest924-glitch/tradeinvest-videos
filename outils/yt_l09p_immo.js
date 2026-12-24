@@ -1,0 +1,101 @@
+// Helpers communs vidéos longues style documentaire
+const LT=(t,d=0.3,sm)=>`<div class="a lt${sm?' sm':''}" data-d="${d}">${t}</div>`;
+const LTS=(arr)=>arr.map(([t,d])=>`<div class="a lt sm" data-d="${d}">${t}</div><div class="gap2"></div>`).join('');
+const BIG=(t,d=0.2)=>`<div class="a big p" data-d="${d}">${t}</div>`;
+const M=(t,d=0.2)=>`<div class="a m" data-d="${d}">${t}</div>`;
+const H=(t,d=0.2)=>`<div class="a h" data-d="${d}">${t}</div>`;
+const XS=(t,d=0.5)=>`<div class="a xs" data-d="${d}">${t}</div>`;
+const PILL=(t,d=0)=>`<div class="a pill" data-d="${d}">${t}</div><div class="gap2"></div>`;
+const G='<div class="gap2"></div>';
+const CNT=(f,t,suf,d)=>`<div class="a big" data-d="${d}" data-from="${f}" data-to="${t}" data-cd="${d}" data-cdur="1.6" data-suf="${suf}">${f}</div>`;
+const COLS=(arr,mw=360)=>`<div class="row">`+arr.map(([k,v,d,hi])=>`<div class="a col${hi?' hi':''}" data-d="${d}" style="min-width:${mw}px"><div class="k">${k}</div><div class="v"${mw<340?' style="font-size:62px"':''}>${v}</div></div>`).join('')+`</div>`;
+const AXEL=`<div class="row" style="align-items:center;gap:70px"><img class="a" data-d="0.1" src="bg/axel_portrait.jpg" style="height:560px;border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.5)"><div style="text-align:left">${H('Moi c’est <span class="or">Axel</span>',0.4)}${G}${M('Trade Invest',0.9)}${G}${XS('l’argent, simplement · avec des vrais chiffres',1.8)}</div></div>`;
+const S=[
+[0.0,'v12_cle',M('ton premier logement',0.1)+BIG('le plus gros achat',0.8),'c'],
+[4.62,'d_telmain',LT('On regarde les annonces… avant de calculer',0.3),''],
+[10.85,'d_fenetre2',LTS([['déceptions',0.2],['temps perdu',0.9],['projet qui tombe à l’eau',1.6]]),''],
+[16.37,'d_calcul',H('Combien tu peux <span class="or">vraiment</span> emprunter',0.3),'c'],
+[25.63,'axel_flou',AXEL,'c'],
+[33.53,'d_etudie',LT('Au programme',0.1)+G+LTS([['la règle des 35 %',0.8],['la durée max',1.7],['apport et frais de notaire',2.6],['ton dossier',3.8],['un exemple chiffré',4.6],['les pièges',5.4]]),''],
+[45.96,'d_ecrit2',PILL('À LA FIN',0.1)+H('les <span class="or">5 règles</span> à retenir',0.6),'c'],
+[52.84,'d_calcul',PILL('RÈGLE 1',0.1)+BIG('35 %',0.6),'c'],
+[56.77,'d_conseil',LT('Règles fixées par le Haut Conseil de stabilité financière',0.3),''],
+[63.04,'d_ecrit',M('mensualités max',0.1)+H('35 % de tes <span class="or">revenus nets</span>',0.6)+M('assurance comprise',1.8),'c'],
+[70.32,'d_calcul',COLS([['revenus nets','2 400 €',0.2],['mensualité max','840 €',1.4,1]],420),'c'],
+[81.65,'d_couple2',COLS([['revenus du foyer','4 000 €',0.2],['mensualité max','1 400 €',1.4,1]],420),'c'],
+[90.15,'d_voiture',LT('Tous tes crédits comptent : auto, conso, 3-4 fois',0.3),''],
+[102.11,'d_conseil',LT('Des dérogations existent… ne compte pas dessus',0.3),''],
+[113.14,'d_signe',M('35 %',0.1)+H('une <span class="or">limite</span>, pas un objectif',0.6),'c'],
+[119.04,'d_calendrier',PILL('RÈGLE 2',0.1)+H('La durée : <span class="or">25 ans</span> max',0.6)+M('27 ans avec beaucoup de travaux',1.8),'c'],
+[129.95,'d_sablier',LTS([['plus long = emprunter plus',0.2],['plus long = plus d’intérêts',1.6]]),''],
+[136.82,'d_calcul',M('taux d’exemple 3,5 %/an assurance comprise',0.1)+G+M('pas le taux du marché',1.4),'c'],
+[146.64,'d_calcul',COLS([['840 €/mois · 20 ans','≈ 145 000 €',0.2],['840 €/mois · 25 ans','≈ 168 000 €',1.6,1]],440),'c'],
+[155.18,'d_fenetre2',M('5 ans de plus',0.1)+BIG('+27 000 €',0.6)+M('payés à la banque',1.6),'c'],
+[159.37,'d_ecrit2',COLS([['coût sur 20 ans','≈ 57 000 €',0.2],['coût sur 25 ans','≈ 84 000 €',1.6,1]],440),'c'],
+[178.68,'d_cochon',PILL('L’APPORT',0.1)+H('Le piège : les <span class="or">frais de notaire</span>',0.6),'c'],
+[184.28,'v13_chambre',LT('Le prix… + les frais d’acquisition',0.3),''],
+[189.67,'d_ecrit',COLS([['ancien','≈ 7 à 8,5 %',0.2,1],['neuf','≈ 2 à 3 %',1.6]],420),'c'],
+[196.51,'v13_chambre',M('ancien à 160 000 €',0.1)+BIG('≈ 12 000 €',0.6)+M('de frais en plus',1.6),'c'],
+[202.15,'d_cochon',LT('Frais souvent payés avec ton épargne',0.3),''],
+[206.59,'v12_cle',LT('1re résidence principale : pas de dernière hausse',0.3),''],
+[217.5,'d_coffre',H('Garde une <span class="or">épargne de précaution</span>',0.3),'c'],
+[223.2,'d_robinet',LTS([['chaudière',0.2],['dégât des eaux',0.9],['taxe foncière',1.6]]),''],
+[230.32,'d_conseil',PILL('TON DOSSIER',0.1)+H('Ce que la banque <span class="or">regarde</span>',0.6),'c'],
+[234.0,'d_ecrit2',LT('1 · La stabilité de tes revenus',0.3),''],
+[245.62,'d_telmain',LT('2 · Tes relevés : 3 derniers mois',0.3),''],
+[250.42,'d_ecrit',LTS([['pas de découvert',0.2],['pas de rejet',0.9],['pas d’excès',1.6]]),''],
+[258.23,'d_carnet',LT('3 · Ta capacité d’épargne',0.3)+G+LT('même 100 à 200 €/mois',1.6,1),''],
+[266.23,'d_cuisine2',LT('4 · Le reste à vivre',0.3),''],
+[278.51,'d_calcul',M('le saut de charge',0.1)+G+COLS([['loyer actuel','600 €',0.6],['future mensualité','840 €',1.6,1]],420),'c'],
+[292.44,'d_cochon',LT('Épargne les 240 € de différence dès maintenant',0.3),''],
+[296.72,'d_calendrier',LTS([['comptes propres',0.2],['épargne régulière',0.9],['pas de nouveau crédit',1.6]]),''],
+[305.0,'d_etudie',PILL('PETITE PARENTHÈSE',0.1),'c'],
+[315.32,'d_ecrit2',PILL('FORMATION',0.1)+H('Trade Invest <span class="or">Academy</span>',0.5)+G+M('lien en description',1.6),'c'],
+[319.57,'d_canape',LT('Sinon : applique ce que tu vois ici',0.3)+G+LT('c’est gratuit',1.8,1),''],
+[325.52,'d_karim',PILL('EXEMPLE',0.1)+H('Thomas, 31 ans',0.5)+M('vit seul · 2 400 € nets/mois · 20 000 € d’épargne',1.4),'c'],
+[335.76,'d_calcul',M('35 % de 2 400 €',0.1)+BIG('840 €/mois',0.6),'c'],
+[341.95,'d_calcul',M('25 ans · taux d’exemple 3,5 %',0.1)+BIG('≈ 168 000 €',0.6),'c'],
+[349.33,'v13_chambre',COLS([['appartement ancien','160 000 €',0.2],['frais de notaire','≈ 12 000 €',1.4,1]],420),'c'],
+[354.77,'d_coffre',LT('Reste ≈ 8 000 € : précaution intacte',0.3)+G+LT('emprunt 160 000 € : ça passe',1.8,1),''],
+[363.68,'d_voiture',M('+ crédit auto',0.1)+BIG('200 €/mois',0.6),'c'],
+[369.6,'d_fenetre2',COLS([['mensualité dispo','640 €',0.2],['capacité','≈ 128 000 €',1.4,1]],420),'c'],
+[376.32,'d_pense',M('à cause d’un crédit auto',0.1)+BIG('− 40 000 €',0.6),'c'],
+[379.38,'d_carnet',LT('Ordres de grandeur, taux d’exemple',0.3),''],
+[386.52,'d_etudie',PILL('LA MÉTHODE',0.1)+H('4 étapes',0.5),'c'],
+[390.54,'d_calcul',LT('1 · Revenus nets × 35 % − crédits en cours',0.3),''],
+[399.09,'d_telmain',LT('2 · Simule avec les taux du moment',0.3),''],
+[409.93,'d_cochon',LT('3 · Apport : frais de notaire + précaution',0.3)+G+LT('virement automatique',1.8,1),''],
+[417.7,'d_ecrit',LT('4 · Nettoie ton dossier',0.3)+G+LT('aucun nouveau crédit',1.8,1),''],
+[431.01,'v12_cle',H('Ensuite seulement : <span class="or">les annonces</span>',0.3),'c'],
+[440.32,'d_robinet',PILL('LES PIÈGES',0.1)+H('Les plus fréquents',0.6),'c'],
+[442.76,'d_telmain',LT('1 · Chercher avant de calculer',0.3),''],
+[451.59,'d_ecrit2',LT('2 · Oublier les frais autour du prix',0.3),''],
+[454.08,'d_ecrit2',LTS([['notaire · garantie · dossier',0.2],['déménagement · travaux · meubles',1.4]]),''],
+[462.71,'d_calcul',LT('3 · Viser pile les 35 %',0.3),''],
+[472.82,'d_voiture',LT('4 · Un crédit conso juste avant',0.3),''],
+[485.97,'d_coffre',LT('5 · Tout mettre dans l’apport',0.3),''],
+[497.32,'d_etudie',PILL('TES QUESTIONS',0.1),'c'],
+[500.32,'d_julien',H('« Acheter sans apport ? »',0.3),'c'],
+[503.34,'d_cochon',LT('Plus difficile, pas impossible',0.3)+G+LT('prévoir au moins les frais de notaire',1.8,1),''],
+[513.96,'d_kevin',H('« Banque ou courtier ? »',0.3),'c'],
+[517.75,'d_conseil',LT('Compare plusieurs offres : le coût total',0.3),''],
+[529.16,'d_lea',H('« Et l’assurance emprunteur ? »',0.3),'c'],
+[532.03,'d_ecrit',LT('Comptée dans les 35 % · tu peux la choisir',0.3),''],
+[542.39,'d_couple',H('« Des aides pour un 1er achat ? »',0.3),'c'],
+[545.83,'v12_cle',LT('Prêt à taux zéro, sous conditions',0.3)+G+LT('les règles changent : renseigne-toi',1.8,1),''],
+[555.68,'d_ecrit2',PILL('LES RÈGLES À RETENIR',0.1),'c'],
+[557.49,'d_calcul',LT('Règle 1 · Calcule avant de chercher',0.3),''],
+[564.3,'d_sablier',LT('Règle 2 · La durée a un prix',0.3),''],
+[570.81,'d_cochon',LT('Règle 3 · Prévois les frais de notaire',0.3),''],
+[577.6,'d_ecrit',LT('Règle 4 · Soigne ton dossier',0.3),''],
+[584.44,'d_coffre',LT('Règle 5 · Garde ta précaution',0.3),''],
+[590.87,'v12_cle',M('pas par une visite…',0.3)+BIG('par un calcul',1.6),'c'],
+[596.98,'d_karim',H('Un achat dans <span class="or">2 ans</span> ?',0.3)+G+M('dis-le en commentaire',1.4),'c'],
+[601.42,'d_telmain',H('Like · Abonne-toi',0.2)+G+M('et partage à quelqu’un qui cherche son 1er appart',1.6),'c'],
+[606.37,'d_lea',PILL('GUIDE GRATUIT',0.1)+H('Lien en <span class="or">description</span>',0.6),'c'],
+[608.49,'d_fenetre',M('Un crédit t’engage et doit être remboursé.',0.1)+G+M('Ceci n’est pas un conseil financier.',0.8),'c']
+];
+const END=616.74;
+const scenes=S.map((s,i)=>({dur:+((i<S.length-1?S[i+1][0]:END)-s[0]).toFixed(2),bg:'bg/'+s[1]+'.jpg',html:s[2],pos:s[3]}));
+scenes.forEach((s,i)=>{if(s.dur<=0)throw 'dur '+i;});
+module.exports={name:'yt_l09p_immo',engine:'engine5doc169.html',cover:1.5,scenes};
