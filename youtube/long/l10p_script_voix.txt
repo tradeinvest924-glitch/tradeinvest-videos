@@ -1,0 +1,126 @@
+VIDÉO LONGUE 10 (peps, 10 min +) — « Le PER : bonne affaire ou piège ? (préparer sa retraite à 30 ans) » — dim 14/02 18h30
+SCRIPT SEUL (préparé le 29/12) : voix NON générée, crédit Speko insuffisant (≈ 0,16 $). Générer dès recharge.
+Chiffres vérifiés le 29/12/2026 (sources pour Axel uniquement) : service-public.gouv.fr F36526 (vérifiée le 12/10/2026) et actualité A18841 (29/04/2026) — plafond de déduction ≈ 10 % des revenus professionnels nets (plancher et plafond indexés sur le PASS, montant personnel indiqué sur l'avis d'imposition), report des plafonds non utilisés porté de 3 à 5 ans à partir de 2026, versements non déductibles à partir de 70 ans, prélèvements sociaux 18,6 % depuis le 01/01/2026, PFU 31,4 % sur les gains ; déblocage anticipé : décès du conjoint, invalidité, surendettement, fin de droits chômage, liquidation judiciaire, achat de la résidence principale ; sortie en capital, en rente ou mixte. Barème IR : tranches 0 / 11 / 30 / 41 / 45 %.
+Calculs : 1 000 € versés → économie d'impôt 110 € (TMI 11 %) ou 300 € (TMI 30 %). Exemple Sarah (fictive, TMI 30 %) : 150 €/mois = 1 800 €/an → ≈ 540 € d'impôt en moins par an.
+
+=== C1 ===
+[enthusiastic] « Ouvre un PER, tu vas payer moins d'impôts ! » Tu as sûrement déjà entendu cette phrase. Par ton banquier, par un collègue, ou dans une pub. Et c'est vrai… en partie. Parce que ce qu'on te dit moins souvent, c'est que ton argent va être bloqué pendant des années, et que les impôts que tu économises aujourd'hui, tu les paieras en partie plus tard.
+
+Alors, le PER : bonne affaire ou piège ? La réponse, c'est : ça dépend de toi. Et aujourd'hui, on va voir exactement de quoi ça dépend.
+
+Moi c'est Axel, de Treyd Ine-veste. Mon truc, c'est d'expliquer l'argent simplement, avec des vrais chiffres, et sans te vendre du rêve.
+
+Alors, au programme aujourd'hui : ce qu'est vraiment un PER, comment marche l'économie d'impôt, la question de ta tranche d'imposition, le blocage de l'argent et les cas où tu peux le récupérer, ce qui se passe à la sortie, un exemple chiffré, et les pièges à éviter. Et reste bien jusqu'au bout : je te donne les cinq règles pour savoir si c'est fait pour toi. Allez, c'est parti !
+
+=== C2 ===
+[enthusiastic] Alors, le PER, c'est quoi ? PER, ça veut dire plan d'épargne retraite. C'est une enveloppe dans laquelle tu mets de l'argent pour ta retraite. Et cet argent, tu peux le placer : sur des supports sans risque, ou sur des supports plus dynamiques, comme des fonds investis en bourse.
+
+Attention : sur ces supports dynamiques, la valeur peut monter, mais elle peut aussi baisser. Il y a donc un risque de perte en capital. C'est pour ça que beaucoup de contrats proposent une gestion qui réduit le risque petit à petit, à mesure que tu te rapproches de la retraite.
+
+Le principe de base est simple : tu verses de l'argent maintenant, il reste bloqué jusqu'à ta retraite, sauf exceptions, et tu le récupères à ce moment-là.
+
+Et le grand argument du PER, c'est son avantage fiscal. Les sommes que tu verses peuvent être déduites de tes revenus imposables. En clair : tu verses, et tu paies moins d'impôt sur le revenu l'année suivante.
+
+Mais retiens bien ça dès maintenant : ce n'est pas un cadeau. C'est un décalage. L'impôt que tu ne paies pas aujourd'hui, tu le paieras en partie quand tu récupéreras ton argent. Toute la question, c'est de savoir si ce décalage est intéressant pour toi.
+
+=== C3 ===
+[enthusiastic] Comment marche cette économie d'impôt ? Tout dépend d'un chiffre : ta tranche marginale d'imposition. C'est le taux d'impôt qui s'applique à la dernière partie de tes revenus.
+
+En France, les tranches, c'est zéro, onze, trente, quarante et un, et quarante-cinq pour cent. La plupart des salariés sont dans la tranche à onze ou à trente pour cent.
+
+Et la règle est simple : ton économie d'impôt, c'est ton versement multiplié par ta tranche.
+
+Exemple. Tu verses mille euros sur ton PER. Si tu es dans la tranche à onze pour cent, tu économises environ cent dix euros d'impôt. Si tu es dans la tranche à trente pour cent, tu économises environ trois cents euros. Même versement, presque trois fois plus d'économie.
+
+Et si tu n'es pas imposable ? Alors tu n'économises rien du tout. Le PER perd son principal avantage.
+
+Il y a aussi une limite : tu ne peux pas déduire autant que tu veux. Le plafond, c'est en gros dix pour cent de tes revenus professionnels, avec un minimum et un maximum. Et bonne nouvelle : ton plafond exact est écrit sur ton avis d'imposition. Pas besoin de le calculer.
+
+=== C4 ===
+[enthusiastic] Maintenant, la vraie question : est-ce que c'est intéressant pour toi ? Et là, il faut penser à deux moments : aujourd'hui, et le jour de ta retraite.
+
+Aujourd'hui, tu économises de l'impôt à ta tranche actuelle. Le jour où tu récupères ton argent, les sommes que tu as déduites seront imposées, en général à ta tranche à ce moment-là.
+
+Donc le PER est surtout intéressant si ta tranche aujourd'hui est plus élevée que celle que tu auras à la retraite. Par exemple : tu es à trente pour cent maintenant, et tu penses être à onze pour cent une fois retraité. Là, tu gagnes vraiment.
+
+À l'inverse, si tu es à onze pour cent aujourd'hui, l'avantage est beaucoup plus faible. Tu bloques ton argent pendant des décennies pour une économie modeste. Pour beaucoup de jeunes actifs, d'autres solutions plus souples peuvent être plus adaptées au départ.
+
+Et un détail important : depuis deux mille vingt-six, si tu n'utilises pas ton plafond une année, tu peux le reporter sur les cinq années suivantes. Avant, c'était trois ans. Donc pas besoin de te précipiter : tu peux commencer quand ta situation s'y prête.
+
+=== C5 ===
+[enthusiastic] Parlons du point qui fait peur : le blocage. En principe, l'argent placé sur un PER est bloqué jusqu'à ta retraite. Si tu as trente ans, ça veut dire potentiellement plus de trente ans.
+
+Mais il existe des cas de sortie anticipée. Le plus connu : l'achat de ta résidence principale. Tu peux débloquer ton PER pour acheter ton logement. C'est un vrai point fort si tu as un projet immobilier à long terme.
+
+Les autres cas sont liés aux accidents de la vie : le décès de ton conjoint, une invalidité, la fin de tes droits au chômage, une situation de surendettement, ou la liquidation judiciaire de ton entreprise si tu es indépendant.
+
+Par contre, tu ne peux pas récupérer ton argent pour un voyage, une voiture, ou simplement parce que tu en as besoin. C'est pour ça qu'il ne faut jamais mettre sur un PER l'argent de ton épargne de précaution, ni l'argent dont tu pourrais avoir besoin dans les prochaines années.
+
+La règle : sur un PER, tu mets uniquement de l'argent que tu es sûr de ne pas toucher avant longtemps.
+
+=== C6 ===
+[enthusiastic] Et le jour de la retraite, qu'est-ce qui se passe ? Tu as le choix : récupérer ton argent en capital, en une ou plusieurs fois, ou sous forme de rente, c'est-à-dire un revenu versé tous les mois jusqu'à la fin de ta vie. Ou un mélange des deux.
+
+Côté impôts, si tu as déduit tes versements, voilà ce qui se passe en capital : la part qui correspond à tes versements est ajoutée à tes revenus et imposée au barème de l'impôt sur le revenu. Et la part qui correspond aux gains, aux plus-values, est imposée au prélèvement forfaitaire unique de trente et un virgule quatre pour cent, prélèvements sociaux compris.
+
+Si tu choisis la rente, elle est imposée comme une pension de retraite, avec en plus des prélèvements sociaux sur une partie.
+
+Mon conseil : à la sortie, tu peux souvent étaler tes retraits en capital sur plusieurs années. Ça évite de tout prendre la même année, et de faire grimper ton impôt d'un coup.
+
+Ce qu'il faut retenir : le PER n'efface pas l'impôt. Il le déplace dans le temps. Et bien utilisé, ce déplacement peut te faire gagner de l'argent.
+
+=== C7 ===
+[enthusiastic] Passons à un exemple. Prenons Sarah. Elle a trente-quatre ans, elle est cadre, et elle est dans la tranche à trente pour cent. Elle a déjà son épargne de précaution, et elle investit déjà un peu à côté.
+
+Elle décide de verser cent cinquante euros par mois sur un PER. Ça fait mille huit cents euros par an.
+
+Avec sa tranche à trente pour cent, elle économise environ cinq cent quarante euros d'impôt chaque année. Autrement dit, ses mille huit cents euros versés ne lui coûtent vraiment qu'environ mille deux cent soixante euros.
+
+Et si elle réinvestit cette économie d'impôt, son effort est encore mieux utilisé.
+
+À la retraite, elle paiera de l'impôt sur ce qu'elle a déduit. Mais si sa tranche descend à onze pour cent, elle aura économisé trente pour cent à l'entrée, et paiera beaucoup moins à la sortie. C'est là que le PER devient vraiment intéressant.
+
+Maintenant, imaginons Lucas, vingt-six ans, dans la tranche à onze pour cent, avec peu d'épargne de côté. Pour lui, l'économie serait de seulement cent dix euros pour mille euros versés, avec de l'argent bloqué pendant des décennies. Pour Lucas, la priorité, c'est plutôt de construire son épargne de précaution, et d'investir de façon plus souple d'abord.
+
+=== C8 ===
+[enthusiastic] Maintenant, les pièges les plus fréquents.
+
+Premier piège : ouvrir un PER juste pour l'économie d'impôt, sans regarder ta tranche. À onze pour cent ou en étant non imposable, l'intérêt est faible, voire nul.
+
+Deuxième piège : bloquer de l'argent dont tu auras besoin. Ton épargne de précaution, ton apport pour un projet proche : rien de tout ça ne doit aller sur un PER.
+
+Troisième piège : ne pas regarder les frais. Frais sur versements, frais de gestion chaque année, frais des fonds. Sur trente ans, des frais élevés peuvent manger une grosse partie de tes gains. Compare plusieurs contrats avant de signer.
+
+Quatrième piège : laisser la gestion par défaut sans la comprendre. Vérifie comment ton argent est placé, et quel niveau de risque tu prends. Un PER, ce n'est pas forcément sans risque.
+
+Et cinquième piège : verser une grosse somme le trente et un décembre sans réfléchir, juste pour faire baisser tes impôts. Mieux vaut des versements réguliers, adaptés à ton budget, toute l'année.
+
+=== C9 ===
+[enthusiastic] Avant de conclure, quelques questions qu'on me pose souvent.
+
+Première question : « PER ou assurance vie ? » Ce n'est pas l'un ou l'autre. L'assurance vie est plus souple, tu peux retirer ton argent à tout moment. Le PER bloque ton argent, mais t'offre une économie d'impôt à l'entrée. Beaucoup de gens commencent par l'assurance vie, et ajoutent un PER quand leurs revenus augmentent.
+
+Deuxième question : « Je peux changer de PER si je ne suis pas satisfait ? » Oui, tu peux transférer ton PER vers un autre contrat. Il peut y avoir des frais de transfert pendant les premières années, alors renseigne-toi avant.
+
+Troisième question : « Je suis obligé de déduire mes versements ? » Non. Tu peux choisir de ne pas les déduire. Dans ce cas, tu n'as pas d'économie d'impôt à l'entrée, mais la part correspondant à tes versements ne sera pas imposée à la sortie. Ça peut avoir du sens si tu n'es pas imposable.
+
+Et une dernière : « Mon entreprise me propose un PER collectif, c'est pareil ? » C'est le même principe, mais avec souvent un plus : l'abondement, c'est-à-dire de l'argent que ton employeur ajoute à tes versements. Si tu en as un, regarde ça en priorité.
+
+=== C10 ===
+[excited] Allez, les règles à retenir.
+
+Première règle : regarde ta tranche. À trente pour cent ou plus, le PER peut être très intéressant. À onze pour cent ou en dessous, beaucoup moins.
+
+Deuxième règle : épargne de précaution d'abord. Jamais d'argent dont tu pourrais avoir besoin sur un PER.
+
+Troisième règle : le PER déplace l'impôt, il ne le supprime pas. L'idée, c'est de déduire quand ta tranche est haute, et de sortir quand elle est plus basse.
+
+Quatrième règle : compare les frais et comprends où ton argent est placé. Et garde en tête le risque de perte en capital sur les supports dynamiques.
+
+Cinquième règle : si ton entreprise propose un PER avec abondement, regarde-le en premier.
+
+[enthusiastic] Et surtout, retiens ça : un bon placement, ce n'est pas celui dont tout le monde parle. C'est celui qui correspond à ta situation.
+
+Et toi, dis-moi en commentaire : tu as déjà un PER, ou tu hésites encore ? Mets un like, abonne-toi, et partage cette vidéo à quelqu'un à qui on a conseillé un PER. Mon guide gratuit est dans la description.
+
+Investir comporte un risque de perte en capital. Ceci n'est pas un conseil financier. À dimanche prochain !
